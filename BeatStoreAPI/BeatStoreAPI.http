@@ -1,0 +1,6 @@
+@BeatStoreAPI_HostAddress = http://localhost:5008
+
+GET {{BeatStoreAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
